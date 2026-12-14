@@ -56,7 +56,7 @@ To keep a post hidden while you work on it, turn on **Hide from site (draft)** a
 2. Each picture spot on the site is listed by page and position (for example *Home · Hero* or *Events page · Feature photo*). Click **Choose an image**, upload your photo, and repeat for any others.
 3. Click **Publish → Publish now**. Your photos appear about a minute later.
 
-Any spot you leave empty keeps its illustration, so you can add photos gradually. Each photo is cropped to fit its frame automatically, so give it a little breathing room around the subject. The label tells you whether a spot is tall (portrait) or wide (landscape). Photos about 1600px on the long side, saved as JPG, keep the site fast.
+Your photos are already in most spots. Two spots, **Home · Hero** and **Home · Meet BellaBoo Bespoke**, show a "Your photo here" placeholder until you upload one. Do those first. Each photo is cropped to fit its frame automatically, so give it a little breathing room around the subject. The label tells you whether a spot is tall (portrait) or wide (landscape). Photos about 1600px on the long side, saved as JPG, keep the site fast.
 
 Blog post photos are added inside each post with the **Cover image** field.
 
@@ -79,7 +79,7 @@ Put your webfont file in the `fonts` folder, named `SilverSouthScript.woff2` (or
 
 ### Still to replace before launch
 
-- **Photos:** upload yours in **Site Photos** (Step 5).
+- **Photos:** upload your hero and "Meet BellaBoo" photos in **Site Photos** (Step 5). The galleries on the Events, Made and Studio pages are built into the page code. Ask Claude (or a web designer) to change those.
 - **Social links:** Instagram, Pinterest and Etsy are plain text in the footer and on the Contact page. They need your real links.
 - **Policies:** add Privacy Policy and Terms pages.
 - **Text:** review the starter copy (FAQs, booking timelines, returns) so it matches how you work.

@@ -5,6 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
   <title>BellaBoo Bespoke · Content Manager</title>
+  <script>
+    // Fallback for browsers without crypto.randomUUID (older Safari, or pages not on https)
+    (function () {
+      var c = window.crypto || window.msCrypto;
+      if (!c) return;
+      if (typeof c.randomUUID !== 'function') {
+        try {
+          c.randomUUID = function () {
+            var b = new Uint8Array(16);
+            c.getRandomValues(b);
+            b[6] = (b[6] & 0x0f) | 0x40;
+            b[8] = (b[8] & 0x3f) | 0x80;
+            var h = Array.prototype.map.call(b, function (x) { return (x + 256).toString(16).slice(1); }).join('');
+            return h.slice(0, 8) + '-' + h.slice(8, 12) + '-' + h.slice(12, 16) + '-' + h.slice(16, 20) + '-' + h.slice(20);
+          };
+        } catch (e) {}
+      }
+    })();
+  </script>
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
