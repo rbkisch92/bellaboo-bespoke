@@ -1,6 +1,6 @@
 [build]
   publish = "."
-  command = "node build-posts.js"
+  command = "npm install --no-audit --no-fund && node build-posts.js"
 
 # Keep the post list fresh when a new article is published
 [[headers]]

@@ -2,7 +2,7 @@
 title: 10 Thoughtful Personalized Gift Ideas for Special Occasions
 category: Made
 date: 2026-11-20
-image: images/work/bride-hanger.jpg
+image: /images/work/bride-hanger.jpg
 excerpt: Explore custom gifts and keepsakes that make celebrations more personal.
 ---
 A name, a date or a little inside joke can turn a lovely gift into a treasured one. Here are ten ideas we love making.

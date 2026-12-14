@@ -1,0 +1,7 @@
+{
+  "name": "bellaboo-bespoke",
+  "private": true,
+  "description": "Builds the journal post list for the BellaBoo Bespoke website.",
+  "scripts": { "build": "node build-posts.js" },
+  "dependencies": { "js-yaml": "4.1.0" }
+}

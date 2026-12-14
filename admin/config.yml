@@ -33,10 +33,34 @@ collections:
         widget: select
         options: [Events, Made, Studio]
       - { label: Publish date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-      - { label: Cover image, name: image, widget: image, required: false, hint: "Optional. A landscape photo works best." }
+      - { label: Cover image, name: image, widget: image, required: false, hint: "Optional. Shown on the journal cards. If left empty, the first Canva page is used." }
       - { label: Short summary, name: excerpt, widget: text, hint: "One or two sentences shown on the journal cards." }
       - { label: Hide from site (draft), name: draft, widget: boolean, default: false, required: false }
-      - { label: Article, name: body, widget: markdown }
+      - label: "Canva design: link or embed code"
+        name: canva
+        widget: text
+        required: false
+        hint: "Optional. In Canva click Share → More → Embed, copy the embed code (or the smart embed link) and paste it here. Edits you make in Canva will show on the site automatically."
+      - label: "Canva design shape"
+        name: canva_shape
+        widget: select
+        required: false
+        default: "auto"
+        hint: "Only used for a Canva link. 'Auto' reads the shape from pasted embed code."
+        options:
+          - { label: "Auto (from embed code)", value: "auto" }
+          - { label: "Portrait page (Letter / A4)", value: "portrait" }
+          - { label: "Instagram post (4:5)", value: "insta" }
+          - { label: "Square", value: "square" }
+          - { label: "Landscape / presentation (16:9)", value: "wide" }
+          - { label: "Story (9:16)", value: "story" }
+      - label: "Canva pages as images"
+        name: pages
+        widget: list
+        required: false
+        hint: "Optional. In Canva click Share → Download → PNG (all pages), then add each page here in order."
+        field: { label: Page, name: page, widget: image }
+      - { label: "Article text", name: body, widget: markdown, required: false, hint: "Optional. Written text shows under the Canva design. A few sentences here help Google find your post, since words inside images can't be searched." }
 
   - name: site
     label: Site Photos

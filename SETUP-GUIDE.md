@@ -6,7 +6,7 @@ This folder is your complete website. It includes:
 - **Your content manager:** the `admin/` folder. You visit `yoursite.com/admin/` to write blog posts.
 - **Your site photos list:** `content/photos.json`, which you edit through **Site Photos** in the content manager.
 - **Your journal posts:** the `content/posts/` folder holds one file per article. Three starter articles are included. Edit or delete them any time.
-- **Settings:** `netlify.toml` and `build-posts.js` tell Netlify how to put the site together. You won't need to touch them.
+- **Settings:** `netlify.toml`, `package.json` and `build-posts.js` tell Netlify how to put the site together. You won't need to touch them.
 
 The content manager saves posts into your site's files, so the site needs to live on GitHub (free) and be published by Netlify (free tier). The setup takes about 20 minutes, once.
 
@@ -49,6 +49,28 @@ From now on, go to **yoursite.com/admin/** and log in.
 4. About a minute later the post appears on your site. The newest three show on the home page, and every post appears on the Journal page.
 
 To keep a post hidden while you work on it, turn on **Hide from site (draft)** and publish. Turn it off when you're ready.
+
+### Blog posts designed in Canva
+
+Every post still needs a **Title**, **Category**, **Publish date** and **Short summary**, which are shown on the journal cards. Then add your Canva design in one of two ways:
+
+**Option A: embed it (updates automatically)**
+1. In Canva, open your design and click **Share → More → Embed**.
+2. Copy the embed code, or the smart embed link.
+3. Paste it into **Canva design: link or embed code**.
+4. Leave **Canva design shape** on *Auto* if you pasted the embed code. If you pasted a link, pick the shape that matches your design.
+
+Any later edits you make in Canva show on the site by themselves. The design loads from Canva, so it's a little slower and needs Canva's embed sharing turned on.
+
+**Option B: upload the pages as images (fastest, sharpest)**
+1. In Canva, click **Share → Download**, choose **PNG** and select all pages.
+2. In the post, under **Canva pages as images**, click **Add Page** and upload each page in order.
+
+If you change the design in Canva later, download it again and replace the images.
+
+**Tips**
+- If you leave **Cover image** empty, the first Canva page is used on the journal card. For the neatest cards, upload a landscape cover image.
+- Add a few sentences in **Article text**. Google can't read words inside a design, so this helps people find your post.
 
 ## Step 5: Add your own photos
 

@@ -2,7 +2,7 @@
 title: A Beginner's Guide to Using SVG Files
 category: Studio
 date: 2026-11-10
-image: images/work/signage-set.jpg
+image: /images/work/signage-set.jpg
 excerpt: Learn what SVG files are and how to use them in your creative projects.
 ---
 SVG files are the secret behind crisp, cuttable designs. Here's what they are and how to get started.

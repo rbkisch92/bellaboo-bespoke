@@ -2,7 +2,7 @@
 title: How to Choose the Perfect Balloon Installation for Your Event
 category: Events
 date: 2026-12-01
-image: images/work/fairy-first-birthday.jpg
+image: /images/work/fairy-first-birthday.jpg
 excerpt: Discover the different installation styles and how to choose one for your celebration.
 ---
 A balloon installation sets the mood the moment guests walk in. Here's a simple way to choose the style that fits your celebration.
