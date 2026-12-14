@@ -1,0 +1,85 @@
+# BellaBoo Bespoke: going live on Netlify
+
+This folder is your complete website. It includes:
+
+- **The website:** `index.html`, the logo images, and `posts.json` (the list of journal posts).
+- **Your content manager:** the `admin/` folder. You visit `yoursite.com/admin/` to write blog posts.
+- **Your site photos list:** `content/photos.json`, which you edit through **Site Photos** in the content manager.
+- **Your journal posts:** the `content/posts/` folder holds one file per article. Three starter articles are included. Edit or delete them any time.
+- **Settings:** `netlify.toml` and `build-posts.js` tell Netlify how to put the site together. You won't need to touch them.
+
+The content manager saves posts into your site's files, so the site needs to live on GitHub (free) and be published by Netlify (free tier). The setup takes about 20 minutes, once.
+
+---
+
+## Step 1: Put the files on GitHub
+
+1. Create a free account at github.com.
+2. Click **New repository**, name it `bellaboo-bespoke`, keep it **Private**, and click **Create repository**.
+3. On the next screen, click **uploading an existing file**.
+4. Unzip this package. Open the `bellaboo-bespoke` folder and drag **everything inside it** onto the GitHub page. Drag the contents, not the folder itself.
+5. Click **Commit changes**.
+
+## Step 2: Publish it with Netlify
+
+1. Go to netlify.com and sign up **with your GitHub account**.
+2. Choose **Add new site → Import an existing project → GitHub**, then pick `bellaboo-bespoke`.
+3. Leave the build settings as they are. They're read from `netlify.toml`.
+4. Click **Deploy**. After a minute your site is live at an address like `something.netlify.app`.
+
+## Step 3: Turn on your blog login
+
+In your Netlify site dashboard:
+
+1. Open **Identity** (under Project/Site configuration) and click **Enable Identity**.
+2. Under **Registration**, choose **Invite only**, so nobody else can sign up.
+3. Under **Services → Git Gateway**, click **Enable Git Gateway**.
+4. Back on the **Identity** tab, click **Invite users** and enter your own email.
+5. Open the invite email, click the link and set a password. You'll land in the content manager.
+
+From now on, go to **yoursite.com/admin/** and log in.
+
+> Note: Netlify has marked the Git Gateway service as no longer recommended for new setups, though it still works. If it ever stops working, edit `admin/config.yml` to use the GitHub login option written inside it, and log into /admin with your GitHub account instead.
+
+## Step 4: Write a blog post
+
+1. Go to **yoursite.com/admin/** → **Journal Posts** → **New Journal Post**.
+2. Fill in the title, category (Events, Made or Studio), date, an optional cover photo, a short summary, and the article itself. The editor has buttons for headings, bold, links and images.
+3. Click **Publish → Publish now**.
+4. About a minute later the post appears on your site. The newest three show on the home page, and every post appears on the Journal page.
+
+To keep a post hidden while you work on it, turn on **Hide from site (draft)** and publish. Turn it off when you're ready.
+
+## Step 5: Add your own photos
+
+1. Go to **yoursite.com/admin/** → **Site Photos** → **Website photos**.
+2. Each picture spot on the site is listed by page and position (for example *Home · Hero* or *Events page · Feature photo*). Click **Choose an image**, upload your photo, and repeat for any others.
+3. Click **Publish → Publish now**. Your photos appear about a minute later.
+
+Any spot you leave empty keeps its illustration, so you can add photos gradually. Each photo is cropped to fit its frame automatically, so give it a little breathing room around the subject. The label tells you whether a spot is tall (portrait) or wide (landscape). Photos about 1600px on the long side, saved as JPG, keep the site fast.
+
+Blog post photos are added inside each post with the **Cover image** field.
+
+## Step 6: Receive contact form enquiries
+
+1. In Netlify, open **Forms** and click **Enable form detection**, then redeploy once (**Deploys → Trigger deploy**).
+2. Under **Forms → Form notifications**, add an **Email notification** to your inbox.
+
+Enquiries will also be listed under **Forms** in Netlify.
+
+## Step 7: Use your own domain
+
+In Netlify, open **Domain management → Add a domain** and follow the steps. You can buy a domain there, or connect one you already own. HTTPS is set up automatically.
+
+## Step 8: Add your Silver South Script font
+
+Put your webfont file in the `fonts` folder, named `SilverSouthScript.woff2` (or `.woff` / `.otf`), and upload it to GitHub in that folder. Check that your font licence allows website use.
+
+---
+
+### Still to replace before launch
+
+- **Photos:** upload yours in **Site Photos** (Step 5).
+- **Social links:** Instagram, Pinterest and Etsy are plain text in the footer and on the Contact page. They need your real links.
+- **Policies:** add Privacy Policy and Terms pages.
+- **Text:** review the starter copy (FAQs, booking timelines, returns) so it matches how you work.

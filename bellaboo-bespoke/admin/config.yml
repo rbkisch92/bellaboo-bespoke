@@ -1,0 +1,57 @@
+# Decap CMS settings for BellaBoo Bespoke
+# Visit yoursite.com/admin/ to write and publish journal posts.
+
+backend:
+  name: git-gateway
+  branch: main
+
+# Alternative if you'd rather log in with GitHub instead of Netlify Identity:
+# backend:
+#   name: github
+#   repo: YOUR-GITHUB-USERNAME/bellaboo-bespoke
+#   branch: main
+
+site_url: /
+logo_url: /word-dark.png
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: posts
+    label: Journal Posts
+    label_singular: Journal Post
+    folder: content/posts
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [date, title, category]
+    summary: "{{title}} · {{category}} · {{date}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - label: Category
+        name: category
+        widget: select
+        options: [Events, Made, Studio]
+      - { label: Publish date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Cover image, name: image, widget: image, required: false, hint: "Optional. A landscape photo works best." }
+      - { label: Short summary, name: excerpt, widget: text, hint: "One or two sentences shown on the journal cards." }
+      - { label: Hide from site (draft), name: draft, widget: boolean, default: false, required: false }
+      - { label: Article, name: body, widget: markdown }
+
+  - name: site
+    label: Site Photos
+    files:
+      - name: photos
+        label: Website photos
+        file: content/photos.json
+        format: json
+        fields:
+          - { label: "Home · Hero (tall portrait, beside the welcome text)", name: home_hero, widget: image, required: false }
+          - { label: "Home · Meet BellaBoo Bespoke (portrait, shown as an oval)", name: home_story, widget: image, required: false }
+          - { label: "Home · What We Create: Events (portrait)", name: home_create_events, widget: image, required: false }
+          - { label: "Home · What We Create: Made (portrait)", name: home_create_made, widget: image, required: false }
+          - { label: "Home · What We Create: Studio (portrait)", name: home_create_studio, widget: image, required: false }
+          - { label: "Events page · Feature photo (tall portrait)", name: events_feature, widget: image, required: false }
+          - { label: "Made page · Feature photo (tall portrait)", name: made_feature, widget: image, required: false }
+          - { label: "Studio page · Feature photo (tall portrait)", name: studio_feature, widget: image, required: false }
+          - { label: "About page · Feature photo (tall portrait)", name: about_feature, widget: image, required: false }
