@@ -60,7 +60,7 @@ collections:
         required: false
         hint: "Optional. In Canva click Share → Download → PNG (all pages), then add each page here in order."
         field: { label: Page, name: page, widget: image }
-      - { label: "Article text", name: body, widget: markdown, required: false, hint: "Optional. Written text shows under the Canva design. A few sentences here help Google find your post, since words inside images can't be searched." }
+      - { label: "Article text", name: body, widget: markdown, required: false, hint: "Paste your post text here (for example, copied from your Canva design). The site styles it in BellaBoo fonts and colours automatically. Use the toolbar for headings (H2 for sections, H3 for small pink labels), quotes and photos. Two photos placed together show side by side." }
 
   - name: site
     label: Site Photos

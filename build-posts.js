@@ -3,6 +3,10 @@
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
+const { marked } = require('marked');
+marked.setOptions({ gfm: true, breaks: true });
+// Turn site-absolute paths (/images/...) into relative ones so they work everywhere
+const rel = h => h.replace(/(src|href)="\/(?!\/)/g, '$1="');
 
 const dir = path.join(__dirname, 'content', 'posts');
 const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.md')) : [];
@@ -24,7 +28,8 @@ const posts = files
     ...p,
     date: asDate(p.date),
     pages: (Array.isArray(p.pages) ? p.pages : []).map(x => (typeof x === 'object' && x ? x.page || x.image : x)).filter(Boolean),
-    canva: p.canva ? String(p.canva).trim() : ''
+    canva: p.canva ? String(p.canva).trim() : '',
+    html: p.body ? rel(marked.parse(String(p.body))) : ''
   }))
   .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 

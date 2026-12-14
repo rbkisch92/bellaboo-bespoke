@@ -50,7 +50,22 @@ From now on, go to **yoursite.com/admin/** and log in.
 
 To keep a post hidden while you work on it, turn on **Hide from site (draft)** and publish. Turn it off when you're ready.
 
-### Blog posts designed in Canva
+### Blog posts written in Canva (styled to match your site) — recommended
+
+This way your post looks like part of your website, in BellaBoo fonts and colours, not like a Canva frame.
+
+1. In Canva, select the text of your post (click into a text box, then **Cmd+A** / **Ctrl+A**), copy it, and paste it into **Article text**.
+2. Tidy the formatting with the editor toolbar:
+   - **Heading 2** for section titles
+   - **Heading 3** for small pink labels
+   - **Quote** for a large centred pull quote
+   - bullet or numbered lists, and links
+3. Add photos with the **+** (image) button. Put two photos one right after the other and they show side by side.
+4. Download any special graphic from Canva as a PNG or JPG and upload it as an image, or as the **Cover image**.
+
+Pasted text may lose some of Canva's styling, which is expected, because the site applies its own look. Expect a minute or two of tidying the headings.
+
+### Blog posts designed in Canva (keeping the Canva design exactly)
 
 Every post still needs a **Title**, **Category**, **Publish date** and **Short summary**, which are shown on the journal cards. Then add your Canva design in one of two ways:
 
