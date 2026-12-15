@@ -525,6 +525,39 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rose-ink);color:var(--ro
   <p>If anything on our website is difficult to use, please let us know through our <a href="#contact">contact form</a> or a message on <a href="https://www.instagram.com/bellaboo_bespoke/" target="_blank" rel="noopener">Instagram</a>. Tell us the page and what you were trying to do, and we'll get you the information or help you need another way, and work to fix the problem.</p>
  </div></div>
 </section>
+<section data-page="cookies" hidden>
+ <div class="pagehero" style="background:var(--forest);color:#F3ECDF"><span class="gk br" style="--gc:#fff;--go:.3"></span><span class="script" style="color:var(--blush)">the small print</span><h1>Cookie Policy</h1><p style="color:#D9D2C2">What cookies are, and how our website uses them.</p></div>
+ <div class="wrap"><div class="legal">
+  <p class="eff">Effective December 15, 2026</p>
+  <p>This policy explains how bellaboo-bespoke.com uses cookies and similar technologies. It should be read together with our <a href="#privacy">Privacy Policy</a>.</p>
+
+  <h2>What are cookies?</h2>
+  <p>Cookies are small text files that a website saves in your browser. Similar technologies, such as local storage, work in much the same way. They can remember things like a sign-in or your preferences, and some are used to track visitors for analytics or advertising.</p>
+
+  <h2>Our short answer</h2>
+  <p>Our website does not set cookies when you browse it. We do not use analytics, advertising or tracking cookies, and we do not use cookies to build a profile of you or follow you across other websites. Because of this, we don't show a cookie banner.</p>
+
+  <h2>Strictly necessary storage</h2>
+  <p>Our website editor (the page at /admin) uses Netlify Identity to sign in our team. When one of us signs in, a sign-in token is saved in that person's browser so the editor stays signed in. This only happens for our team, not for visitors browsing the site.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+   <li><strong>Netlify</strong> hosts our website and contact form. Like any web host, it receives basic technical information, such as your IP address, to deliver pages and protect against spam. It does not set tracking cookies on our site.</li>
+   <li><strong>Google Fonts</strong> delivers some of our fonts. Your browser connects to Google to download them, which shares your IP address and browser details with Google. Google Fonts does not set cookies.</li>
+   <li><strong>Canva</strong>: some journal posts may show a design embedded from Canva. When you view one of those posts, Canva may set its own cookies under the Canva privacy and cookie policies.</li>
+   <li><strong>Etsy, Instagram and Pinterest</strong>: we only link to these sites. They may use cookies once you click through to them, under their own policies.</li>
+  </ul>
+
+  <h2>Managing cookies</h2>
+  <p>You can block or delete cookies in your browser settings, usually under Privacy or Security. Blocking cookies won't affect how our website works for visitors. It may affect embedded Canva designs and the websites we link to. To learn more, see your browser's help pages.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we ever add analytics, advertising or other non-essential cookies, we will update this policy and the effective date above. Where the law requires it, we will ask for your consent before setting them.</p>
+
+  <h2>Questions</h2>
+  <p>If you have questions about cookies or your information, please reach out through our <a href="#contact">contact form</a> or a message on <a href="https://www.instagram.com/bellaboo_bespoke/" target="_blank" rel="noopener">Instagram</a>.</p>
+ </div></div>
+</section>
 <section data-page="privacy" hidden>
 <style>
 .legal{max-width:780px;margin:0 auto;padding:clamp(44px,6vw,72px) 0 clamp(60px,8vw,100px)}
@@ -541,7 +574,7 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rose-ink);color:var(--ro
   <p>BellaBoo Bespoke ("we", "us") is a small creative studio based in the San Francisco Bay Area, California. This policy explains what information we collect when you visit bellaboo-bespoke.com or contact us, how we use it, and the choices you have.</p>
 
   <h2>Information we collect</h2>
-  <p><strong>Information you give us.</strong> When you send an enquiry through our contact form, we collect your name, email address, the service you're interested in, your event date (if you share one) and your message. If you contact us through Instagram, Pinterest or Etsy, we receive the information you share there.</p>
+  <p><strong>Information you give us.</strong> When you send an enquiry through our contact form, we collect your name, email address, the service you're interested in, your event date (if you share one), your message, and a record that you agreed to this policy. If you contact us through Instagram, Pinterest or Etsy, we receive the information you share there.</p>
   <p><strong>Information collected automatically.</strong> Like most websites, our hosting provider records basic technical information when you visit, such as your IP address, browser type, the pages you view and the time of your visit. When pages load our fonts, Google Fonts also receives your IP address and browser information.</p>
   <p>We do not use analytics, advertising or tracking cookies, and we do not build profiles of visitors.</p>
 
@@ -566,6 +599,9 @@ nav a:hover,nav a[aria-current=page]{border-color:var(--rose-ink);color:var(--ro
 
   <h2>Purchases and other websites</h2>
   <p>Digital downloads and some products are sold through Etsy. Information you provide when buying on Etsy is handled under Etsy's own privacy policy. Our site also links to Instagram, Pinterest and Etsy, which have their own privacy practices. We are not responsible for how other websites handle your information.</p>
+
+  <h2>Cookies</h2>
+  <p>Our website does not set cookies when you browse it. For details, see our <a href="#cookies">Cookie Policy</a>.</p>
 
   <h2>Do Not Track signals</h2>
   <p>Some browsers can send a "Do Not Track" signal. Because we do not track visitors across websites or over time, and we do not allow third parties to do so for advertising on our site, our website does not change its behaviour in response to these signals. Our hosting and font providers may still receive the basic technical information described above.</p>
@@ -681,6 +717,13 @@ form .full{grid-column:1/-1}
 label{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 input,select,textarea{font:300 16px Jost,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:13px 14px;min-height:48px;border-radius:0;letter-spacing:0;text-transform:none}
 textarea{min-height:140px;resize:vertical}
+input[type=date]:focus-within{outline:2px solid var(--rose-ink);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.consent{display:flex;gap:12px;align-items:flex-start;padding:4px 0}
+.consent input{flex:none;width:22px;height:22px;min-height:0;margin:2px 0 0;padding:0;accent-color:var(--forest);cursor:pointer}
+.consent label{display:block;font-size:14px;letter-spacing:0;text-transform:none;color:var(--ink);line-height:1.5;cursor:pointer;padding:0}
+.consent label a{color:var(--rose-ink)}
+#sent.err{color:var(--rose-ink)}
 .fnote{margin:0;font-size:13px;letter-spacing:0;text-transform:none;color:var(--mute)}.fnote a{color:var(--rose-ink)}
 #sent{grid-column:1/-1;margin:0;color:var(--euc);font-size:15px}
 .faq{padding:0 0 clamp(60px,8vw,100px);max-width:860px;margin:0 auto}
@@ -703,9 +746,10 @@ details p{color:var(--mute);margin:12px 0 0}
     <label>I'm interested in<select id="f-type" name="type"><option>BellaBoo Events</option><option>BellaBoo Made</option><option>BellaBoo Studio</option><option>Something else</option></select></label>
     <label>Event date (if any)<input id="f-date" name="date" type="date"></label>
     <label class="full">Tell us about it<textarea id="f-msg" name="message"></textarea></label>
-    <p class="full fnote">We use your details only to reply to your enquiry and plan your project. See our <a href="#privacy">Privacy Policy</a>.</p>
+    <p class="full fnote">We use your details only to reply to your enquiry and plan your project. See our <a href="#privacy">Privacy Policy</a> and <a href="#cookies">Cookie Policy</a>.</p>
+    <div class="full consent"><input type="checkbox" id="f-consent" name="consent" value="Yes, agreed to Privacy Policy" required aria-describedby="sent"><label for="f-consent">I agree to the <a href="#privacy">Privacy Policy</a> and consent to BellaBoo Bespoke using my details to respond to my enquiry. <span aria-hidden="true">*</span></label></div>
     <div class="full"><button class="btn" type="submit">Send enquiry</button></div>
-    <p id="sent" role="status"></p>
+    <p id="sent" role="status" aria-live="polite"></p>
    </form>
   </div>
   <div class="faq" id="faq">
@@ -734,7 +778,7 @@ footer h3{font-size:19px;margin:4px 0 8px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--rose-ink)}
 footer p{margin:0 0 6px;color:#C9D3BC}
 footer .base{border-top:1px solid #4d5a4b;margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#C9D3BC;font-size:14px}
-footer .base div{display:flex;gap:24px}
+footer .base div{display:flex;flex-wrap:wrap;gap:8px 24px}
 @media(max-width:860px){footer .grid{grid-template-columns:repeat(2,minmax(0,1fr))}footer .grid>div:first-child{grid-column:1/-1}}
 </style>
 <footer>
@@ -746,7 +790,7 @@ footer .base div{display:flex;gap:24px}
    <div><h2 class="fh">Help</h2><ul><li><a href="#contact">Contact us</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#faq">Digital download help</a></li><li><a href="#faq">Shipping &amp; returns</a></li></ul></div>
    <div><h2 class="fh">Connect</h2><ul><li><a href="https://www.instagram.com/bellaboo_bespoke/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.pinterest.com/rebeccakisch/" target="_blank" rel="noopener">Pinterest</a></li><li><a href="https://www.etsy.com/shop/BellaBooBespoke" target="_blank" rel="noopener">Etsy Shop</a></li></ul></div>
   </div>
-  <div class="base"><span>© 2026 BellaBoo Bespoke. All rights reserved.</span><div><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#accessibility">Accessibility</a></div></div>
+  <div class="base"><span>© 2026 BellaBoo Bespoke. All rights reserved.</span><div><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#cookies">Cookie Policy</a><a href="#accessibility">Accessibility</a></div></div>
  </div>
 </footer>
 
@@ -820,8 +864,10 @@ function route(){let h=location.hash.slice(1)||'home';let anchor=null;
  links.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+(h==='post'?'journal':h))&&a.setAttribute('aria-current','page'));
  document.querySelectorAll('[data-page="'+h+'"] .art').forEach(paint);
  nav.classList.remove('open');menu.setAttribute('aria-expanded','false');
- if(anchor)anchor.scrollIntoView();else window.scrollTo(0,0)}
-addEventListener('hashchange',route);route();
+ if(anchor)anchor.scrollIntoView();else window.scrollTo(0,0);
+ if(routed){const t=anchor||document.querySelector('[data-page="'+h+'"]:not([hidden]) h1');if(t){if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}}
+ routed=true}
+let routed=false;addEventListener('hashchange',route);route();
 fetch('content/photos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;document.querySelectorAll('[data-slot]').forEach(el=>{let src=d[el.dataset.slot];if(!src)return;src=String(src).replace(/^\//,'');const img=new Image();img.alt='';img.loading='lazy';img.src=src;img.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';el.innerHTML='';el.appendChild(img)})}).catch(()=>{});
 fetch('posts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&Array.isArray(d.posts)&&d.posts.length){POSTS=d.posts;renderJournal();if(location.hash.startsWith('#post-'))renderPost(location.hash.slice(6))}}).catch(()=>{});
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
@@ -831,12 +877,14 @@ menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.set
  v.addEventListener('play',()=>set(true));v.addEventListener('pause',()=>set(false));setTimeout(()=>set(!v.paused),600);
  bt.addEventListener('click',()=>{if(v.paused)v.play().catch(()=>{});else v.pause()});}}
 document.getElementById('form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,out=document.getElementById('sent');
- const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-email').value.trim();
- if(!n||!/.+@.+\..+/.test(m)){out.style.color=C.rose;out.textContent='Please add your name and a valid email.';return}
- out.style.color='';out.textContent='Sending…';
+ const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-email').value.trim(),ok=document.getElementById('f-consent');
+ out.classList.remove('err');out.style.color='';ok.removeAttribute('aria-invalid');
+ if(!n||!/.+@.+\..+/.test(m)){out.classList.add('err');out.textContent='Please add your name and a valid email.';return}
+ if(!ok.checked){out.classList.add('err');ok.setAttribute('aria-invalid','true');out.textContent='Please tick the box to agree to our Privacy Policy so we can reply to your enquiry.';ok.focus();return}
+ out.textContent='Sending…';
  try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
   if(!r.ok)throw 0;f.reset();out.textContent='Thank you, '+n+'! Your enquiry has been sent and we\'ll be in touch soon.'}
- catch(_){out.style.color=C.rose;out.textContent='This form only sends once the site is live on Netlify. For now, please reach out on Instagram.'}});
+ catch(_){out.classList.add('err');out.textContent='This form only sends once the site is live on Netlify. For now, please reach out on Instagram.'}});
 }
 </script>
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
